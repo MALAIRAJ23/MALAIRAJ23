@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HERO BANNER -->
-<img src="./assets/banner.svg" width="100%" alt="Malairaj Header Banner"/>
+<img src="./assets/banner.svg" width="100%" alt="MALAIRAJ Banner"/>
 
 <br/><br/>
 
@@ -22,187 +22,233 @@
   <a href="mailto:malai2326raj@gmail.com">
     <img src="https://img.shields.io/badge/Email-130f26?style=for-the-badge&logo=gmail&logoColor=c084fc" alt="Email"/>
   </a>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=MALAIRAJ23&color=7e22ce&style=for-the-badge&label=VIEWS&labelColor=130f26" alt="Profile Views"/>
 </p>
 
-</div>
-
 <br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:a855f7,100:0d1117&height=2" width="100%" alt="divider"/>
 
 <!-- 01. ABOUT -->
-<h3><code>// 01. ABOUT</code></h3>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,35:3b0764,100:0d1117&height=2" width="100%" alt="divider"/>
+<h2>01. ABOUT</h2>
 
-<table width="100%">
-  <tr>
-    <td width="54%" valign="top">
-      <h3>Hi, I'm Malai Raj 👋</h3>
-      <p>
-        An <b>Integrated M.Sc. Data Science</b> student, passionate about building scalable web applications, exploring data, and leveraging Machine Learning to solve real-world problems.
-      </p>
-      <p><i>Always curious. Always coding. 🚀</i></p>
-    </td>
-    <td width="46%" valign="top">
-      <br/>
-      <p>
-        🎓 <b>Education</b> &nbsp;&nbsp;:&nbsp; Integrated M.Sc. Data Science<br/><br/>
-        📍 <b>Location</b> &nbsp;&nbsp;&nbsp;&nbsp;:&nbsp; Tamil Nadu, India 🇮🇳<br/><br/>
-        💼 <b>Status</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp; Open to Internships &amp; Full-Time Roles<br/><br/>
-        👥 <b>Roles</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp; Software Developer &bull; Data Analyst &bull; ML Engineer
-      </p>
-    </td>
-  </tr>
-</table>
+<h3>Hi, I'm Malai Raj 👋</h3>
+
+<p align="center">
+  An <b>Integrated M.Sc. Data Science</b> student, passionate about building scalable web applications,<br/>
+  exploring data, and leveraging Machine Learning to solve real-world problems.<br/><br/>
+  <i>Always curious. Always coding. 🚀</i>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Education-Integrated_M.Sc._Data_Science-6d28d9?style=for-the-badge&labelColor=130f26" alt="Education"/>
+  <img src="https://img.shields.io/badge/Location-Tamil_Nadu%2C_India-7e22ce?style=for-the-badge&labelColor=130f26" alt="Location"/>
+  <br/>
+  <img src="https://img.shields.io/badge/Status-Open_to_Internships_%26_Full--Time_Roles-10b981?style=for-the-badge&labelColor=130f26" alt="Status"/>
+  <br/>
+  <img src="https://img.shields.io/badge/Roles-Software_Developer_%E2%80%A2_Data_Analyst_%E2%80%A2_ML_Engineer-9333ea?style=for-the-badge&labelColor=130f26" alt="Roles"/>
+</p>
 
 <br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:a855f7,100:0d1117&height=2" width="100%" alt="divider"/>
 
 <!-- 02. TECH STACK -->
-<h3><code>// 02. TECH STACK</code></h3>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,35:3b0764,100:0d1117&height=2" width="100%" alt="divider"/>
+<h2>02. TECH STACK</h2>
 
-<table width="100%">
-  <tr>
-    <td colspan="2" width="33%" align="center" valign="top">
-      <b>Languages</b><br/><br/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="32" alt="Python"/>&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="32" alt="JavaScript"/>&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="32" alt="SQL"/>&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="32" alt="HTML5"/>&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="32" alt="CSS3"/>
-      <br/><br/>
-    </td>
-    <td colspan="2" width="33%" align="center" valign="top">
-      <b>Frontend</b><br/><br/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="32" alt="React"/>&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" height="32" alt="Tailwind CSS"/>&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" height="32" alt="Bootstrap"/>&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" height="32" alt="Vite"/>
-      <br/><br/>
-    </td>
-    <td colspan="2" width="34%" align="center" valign="top">
-      <b>Backend &amp; Data</b><br/><br/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" height="32" alt="Node.js"/>&nbsp;&nbsp;
-      <img src="https://cdn.simpleicons.org/express/ffffff" height="30" alt="Express"/>&nbsp;&nbsp;
-      <img src="https://cdn.simpleicons.org/flask/ffffff" height="30" alt="Flask"/>&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" height="32" alt="MongoDB"/>&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="32" alt="PostgreSQL"/>
-      <br/><br/>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="3" width="50%" align="center" valign="top">
-      <b>AI / ML</b><br/><br/>
-      <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="32" alt="scikit-learn"/>&nbsp;&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" height="32" alt="PyTorch"/>&nbsp;&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" height="32" alt="TensorFlow"/>&nbsp;&nbsp;&nbsp;
-      <img src="https://cdn.simpleicons.org/pandas/c084fc" height="32" alt="Pandas"/>&nbsp;&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="32" alt="NumPy"/>
-      <br/><br/>
-    </td>
-    <td colspan="3" width="50%" align="center" valign="top">
-      <b>Tools &amp; Others</b><br/><br/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="32" alt="Git"/>&nbsp;&nbsp;&nbsp;
-      <img src="https://cdn.simpleicons.org/github/ffffff" height="30" alt="GitHub"/>&nbsp;&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" height="32" alt="Postman"/>&nbsp;&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="32" alt="VS Code"/>&nbsp;&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="32" alt="Linux"/>
-      <br/><br/>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <b>Languages &amp; Frontend</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=py,js,mysql,html,css,react,tailwind,bootstrap,vite&perline=9&theme=dark" alt="Languages and Frontend"/>
+</p>
 
 <br/>
+
+<p align="center">
+  <b>Backend, Databases &amp; AI / ML</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,flask,mongodb,postgres,sklearn,pytorch,tensorflow&perline=8&theme=dark" alt="Backend and AI/ML"/>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Pandas-130f26?style=for-the-badge&logo=pandas&logoColor=c084fc" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-130f26?style=for-the-badge&logo=numpy&logoColor=38bdf8" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Jupyter-130f26?style=for-the-badge&logo=jupyter&logoColor=f97316" alt="Jupyter"/>
+  <img src="https://img.shields.io/badge/SQL-130f26?style=for-the-badge&logo=postgresql&logoColor=60a5fa" alt="SQL"/>
+</p>
+
+<br/>
+
+<p align="center">
+  <b>Tools &amp; Platforms</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,netlify,vercel,linux&perline=7&theme=dark" alt="Tools and Platforms"/>
+</p>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:a855f7,100:0d1117&height=2" width="100%" alt="divider"/>
 
 <!-- 03. SELECTED PROJECTS -->
-<h3><code>// 03. SELECTED PROJECTS</code></h3>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,35:3b0764,100:0d1117&height=2" width="100%" alt="divider"/>
+<h2>03. SELECTED PROJECTS</h2>
 
-<table width="100%">
+<p align="center">
+  <i>Featured full-stack applications, data dashboards, and machine learning systems.</i>
+</p>
+
+<table>
   <tr>
-    <td width="50%" valign="top">
-      <b>🩺 SympAI</b> &nbsp;<img src="https://img.shields.io/badge/AI_%2F_NLP-2e1065?style=flat-square" alt="AI/NLP"/><br/>
-      <sub>AI Medical Assistant using NLP &amp; LLMs</sub><br/><br/>
-      <a href="https://github.com/MALAIRAJ23/REPO-NAME"><b>View Project →</b></a>
+    <td width="50%" align="center" valign="top">
+      <img width="440" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:581c87,100:0d1117&height=2" alt=""/>
+      <h3>🩺 SympAI</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/AI_%2F_NLP-6d28d9?style=flat-square" alt="AI/NLP"/>
+        <img src="https://img.shields.io/badge/Python-130f26?style=flat-square&logo=python&logoColor=3776AB" alt="Python"/>
+        <img src="https://img.shields.io/badge/Flask-130f26?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
+      </p>
+      <p align="center">
+        AI Medical Assistant using NLP &amp; ML models to analyze symptoms and predict potential medical conditions.
+      </p>
+      <a href="https://github.com/MALAIRAJ23/REPO-NAME">
+        <img src="https://img.shields.io/badge/View_Project_%E2%86%92-7e22ce?style=for-the-badge&logo=github&logoColor=white&labelColor=130f26" alt="View SympAI"/>
+      </a>
+      <br/><br/>
     </td>
-    <td width="50%" valign="top">
-      <b>🛒 Shoppers Verdict</b> &nbsp;<img src="https://img.shields.io/badge/Web_App-2e1065?style=flat-square" alt="Web App"/><br/>
-      <sub>Product review analyzer with sentiment insights</sub><br/><br/>
-      <a href="https://github.com/MALAIRAJ23/REPO-NAME"><b>View Project →</b></a>
+    <td width="50%" align="center" valign="top">
+      <img width="440" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:581c87,100:0d1117&height=2" alt=""/>
+      <h3>🛒 Shoppers Verdict</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Web_App-6d28d9?style=flat-square" alt="Web App"/>
+        <img src="https://img.shields.io/badge/React-130f26?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+        <img src="https://img.shields.io/badge/JavaScript-130f26?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
+      </p>
+      <p align="center">
+        Product review analyzer and verdict platform delivering sentiment insights and community ratings for smarter buying.
+      </p>
+      <a href="https://github.com/MALAIRAJ23/REPO-NAME">
+        <img src="https://img.shields.io/badge/View_Project_%E2%86%92-7e22ce?style=for-the-badge&logo=github&logoColor=white&labelColor=130f26" alt="View Shoppers Verdict"/>
+      </a>
+      <br/><br/>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <b>🌿 DigiGarden</b> &nbsp;<img src="https://img.shields.io/badge/Web_App-2e1065?style=flat-square" alt="Web App"/><br/>
-      <sub>Smart gardening assistant with plant disease detection</sub><br/><br/>
-      <a href="https://github.com/MALAIRAJ23/REPO-NAME"><b>View Project →</b></a>
+    <td width="50%" align="center" valign="top">
+      <img width="440" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:581c87,100:0d1117&height=2" alt=""/>
+      <h3>🌿 DigiGarden</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Web_App-6d28d9?style=flat-square" alt="Web App"/>
+        <img src="https://img.shields.io/badge/React-130f26?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+        <img src="https://img.shields.io/badge/JavaScript-130f26?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
+      </p>
+      <p align="center">
+        Smart gardening assistant with watering reminders, plant health tracking, and plant disease detection.
+      </p>
+      <a href="https://github.com/MALAIRAJ23/REPO-NAME">
+        <img src="https://img.shields.io/badge/View_Project_%E2%86%92-7e22ce?style=for-the-badge&logo=github&logoColor=white&labelColor=130f26" alt="View DigiGarden"/>
+      </a>
+      <br/><br/>
     </td>
-    <td width="50%" valign="top">
-      <b>🎵 Spotify Analytics Dashboard</b> &nbsp;<img src="https://img.shields.io/badge/Data_Analytics-2e1065?style=flat-square" alt="Data Analytics"/><br/>
-      <sub>Track and visualize Spotify data</sub><br/><br/>
-      <a href="https://github.com/MALAIRAJ23/REPO-NAME"><b>View Project →</b></a>
+    <td width="50%" align="center" valign="top">
+      <img width="440" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:581c87,100:0d1117&height=2" alt=""/>
+      <h3>🎵 Spotify Analytics Dashboard</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Data_Analytics-6d28d9?style=flat-square" alt="Data Analytics"/>
+        <img src="https://img.shields.io/badge/Python-130f26?style=flat-square&logo=python&logoColor=3776AB" alt="Python"/>
+        <img src="https://img.shields.io/badge/Spotify_API-130f26?style=flat-square&logo=spotify&logoColor=1DB954" alt="Spotify API"/>
+      </p>
+      <p align="center">
+        Interactive dashboard to track and visualize Spotify listening history, top tracks, and artist affinities.
+      </p>
+      <a href="https://github.com/MALAIRAJ23/REPO-NAME">
+        <img src="https://img.shields.io/badge/View_Project_%E2%86%92-7e22ce?style=for-the-badge&logo=github&logoColor=white&labelColor=130f26" alt="View Spotify Analytics"/>
+      </a>
+      <br/><br/>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <b>🛡️ Smart Mask Recommendation</b> &nbsp;<img src="https://img.shields.io/badge/ML-2e1065?style=flat-square" alt="ML"/><br/>
-      <sub>AI-powered mask recommendation system</sub><br/><br/>
-      <a href="https://github.com/MALAIRAJ23/REPO-NAME"><b>View Project →</b></a>
+    <td width="50%" align="center" valign="top">
+      <img width="440" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:581c87,100:0d1117&height=2" alt=""/>
+      <h3>🛡️ Smart Mask Recommendation</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/ML-6d28d9?style=flat-square" alt="ML"/>
+        <img src="https://img.shields.io/badge/Python-130f26?style=flat-square&logo=python&logoColor=3776AB" alt="Python"/>
+        <img src="https://img.shields.io/badge/scikit--learn-130f26?style=flat-square&logo=scikit-learn&logoColor=F7931E" alt="scikit-learn"/>
+      </p>
+      <p align="center">
+        AI-powered mask recommendation system evaluating Air Quality Index (AQI) and environmental pollution metrics.
+      </p>
+      <a href="https://github.com/MALAIRAJ23/REPO-NAME">
+        <img src="https://img.shields.io/badge/View_Project_%E2%86%92-7e22ce?style=for-the-badge&logo=github&logoColor=white&labelColor=130f26" alt="View Smart Mask Recommendation"/>
+      </a>
+      <br/><br/>
     </td>
-    <td width="50%" valign="top">
-      <b>📊 Student Failure Prediction</b> &nbsp;<img src="https://img.shields.io/badge/Analytics-2e1065?style=flat-square" alt="Analytics"/><br/>
-      <sub>Predict student performance using ML models</sub><br/><br/>
-      <a href="https://github.com/MALAIRAJ23/REPO-NAME"><b>View Project →</b></a>
+    <td width="50%" align="center" valign="top">
+      <img width="440" height="2" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:581c87,100:0d1117&height=2" alt=""/>
+      <h3>📊 Student Failure Prediction</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Analytics-6d28d9?style=flat-square" alt="Analytics"/>
+        <img src="https://img.shields.io/badge/Python-130f26?style=flat-square&logo=python&logoColor=3776AB" alt="Python"/>
+        <img src="https://img.shields.io/badge/scikit--learn-130f26?style=flat-square&logo=scikit-learn&logoColor=F7931E" alt="scikit-learn"/>
+      </p>
+      <p align="center">
+        Predictive machine learning pipeline identifying at-risk students early to improve academic outcomes.
+      </p>
+      <a href="https://github.com/MALAIRAJ23/REPO-NAME">
+        <img src="https://img.shields.io/badge/View_Project_%E2%86%92-7e22ce?style=for-the-badge&logo=github&logoColor=white&labelColor=130f26" alt="View Student Failure Prediction"/>
+      </a>
+      <br/><br/>
     </td>
   </tr>
 </table>
 
 <br/>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:a855f7,100:0d1117&height=2" width="100%" alt="divider"/>
 <!-- 04. GITHUB ACTIVITY -->
-<h3><code>// 04. GITHUB ACTIVITY</code></h3>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,35:3b0764,100:0d1117&height=2" width="100%" alt="divider"/>
+<h2>04. GITHUB ACTIVITY</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/MALAIRAJ23?style=for-the-badge&logo=github&logoColor=c084fc&color=7e22ce&labelColor=130f26" alt="Followers"/>
+  &nbsp;
+  <img src="https://img.shields.io/github/stars/MALAIRAJ23?affiliations=OWNER&style=for-the-badge&logo=github&logoColor=c084fc&color=9333ea&labelColor=130f26" alt="Total Stars"/>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=MALAIRAJ23&color=6d28d9&style=for-the-badge&label=PROFILE_VIEWS&labelColor=130f26" alt="Profile Views"/>
+</p>
 
 <br/>
 
-<div align="center">
-  <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=MALAIRAJ23&show_icons=true&bg_color=0e0b16&border_color=2e1f4d&border_radius=12&title_color=c084fc&icon_color=a855f7&text_color=e2e8f0" height="150" alt="Profile Stats"/>
-    <img src="https://streak-stats.demolab.com/?user=MALAIRAJ23&background=0e0b16&border=2e1f4d&border_radius=12&ring=a855f7&fire=c084fc&currStreakNum=c084fc&currStreakLabel=e2e8f0&sideNums=e2e8f0&sideLabels=94a3b8&dates=64748b" height="150" alt="Current Streak"/>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MALAIRAJ23&layout=donut&bg_color=0e0b16&border_color=2e1f4d&border_radius=12&title_color=c084fc&text_color=e2e8f0" height="150" alt="Top Languages"/>
-  </p>
-
-  <p align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=MALAIRAJ23&bg_color=0e0b16&color=c084fc&line=9333ea&point=e9d5ff&area=true&area_color=581c87&border_color=2e1f4d&radius=12" width="100%" alt="Contribution Activity"/>
-  </p>
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=MALAIRAJ23&background=0e0b16&border=2e1f4d&border_radius=12&ring=a855f7&fire=c084fc&currStreakNum=c084fc&currStreakLabel=e2e8f0&sideNums=e2e8f0&sideLabels=94a3b8&dates=64748b" height="175" alt="Current Streak"/>
+</p>
 
 <br/>
 
+<p align="center">
+  <img src="https://ghchart.rshah.org/9333ea/MALAIRAJ23" width="95%" alt="Contribution Heatmap"/>
+</p>
 <!-- 05. LET'S CONNECT -->
-<h3><code>// 05. LET'S CONNECT</code></h3>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,35:3b0764,100:0d1117&height=2" width="100%" alt="divider"/>
+<h2>05. LET'S CONNECT</h2>
 
-<table width="100%">
-  <tr>
-    <td width="58%" align="center" valign="middle">
-      <a href="mailto:malai2326raj@gmail.com">
-        <img src="https://img.shields.io/badge/Email_Me-130f26?style=for-the-badge&logo=gmail&logoColor=c084fc" alt="Email Me"/>
-      </a>
-      <a href="https://www.linkedin.com/in/malairaj/">
-        <img src="https://img.shields.io/badge/LinkedIn-130f26?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn"/>
-      </a>
-      <a href="https://portfolio-malairaj.netlify.app/">
-        <img src="https://img.shields.io/badge/Portfolio-130f26?style=for-the-badge&logo=vercel&logoColor=c084fc" alt="Portfolio"/>
-      </a>
-      <a href="https://github.com/MALAIRAJ23">
-        <img src="https://img.shields.io/badge/GitHub-130f26?style=for-the-badge&logo=github&logoColor=e9d5ff" alt="GitHub"/>
-      </a>
-    </td>
-    <td width="42%" align="center" valign="middle">
-      <i>"Turning ideas into impact, one commit at a time."</i>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="mailto:malai2326raj@gmail.com">
+    <img src="https://img.shields.io/badge/Email_Me-130f26?style=for-the-badge&logo=gmail&logoColor=c084fc" alt="Email Me"/>
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/malairaj/">
+    <img src="https://img.shields.io/badge/LinkedIn-130f26?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn"/>
+  </a>
+  &nbsp;
+  <a href="https://portfolio-malairaj.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-130f26?style=for-the-badge&logo=vercel&logoColor=c084fc" alt="Portfolio"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/MALAIRAJ23">
+    <img src="https://img.shields.io/badge/GitHub-130f26?style=for-the-badge&logo=github&logoColor=e9d5ff" alt="GitHub"/>
+  </a>
+</p>
 
-<div align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Glowing Purple Wave Footer"/>
+<br/>
+
+<p align="center">
+  <i>"Turning ideas into impact, one commit at a time."</i>
+</p>
+
+<img src="./assets/footer.svg" width="100%" alt="Glowing Purple Wave Footer"/>
+
 </div>
