@@ -1,1 +1,105 @@
 
+<svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="clip">
+      <rect width="1200" height="280" rx="16"/>
+    </clipPath>
+    <linearGradient id="sky" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090516"/>
+      <stop offset="45%" stop-color="#170b33"/>
+      <stop offset="78%" stop-color="#2c1059"/>
+      <stop offset="100%" stop-color="#0d061f"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="985" cy="112" r="145" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d8b4fe" stop-opacity="0.65"/>
+      <stop offset="45%" stop-color="#9333ea" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#170b33" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moonBody" cx="965" cy="92" r="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f5e9ff"/>
+      <stop offset="55%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#7e22ce"/>
+    </radialGradient>
+    <radialGradient id="centerGlow" cx="600" cy="130" r="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6b21a8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#090516" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="360" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f3e8ff"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="mountainBack" x1="0" y1="140" x2="0" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4c1d95" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#130829" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="mountainMid" x1="0" y1="170" x2="0" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2e1065" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0b0518" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="lineLeft" x1="310" y1="0" x2="410" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="lineRight" x1="790" y1="0" x2="890" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <!-- Sky & Glows -->
+    <rect width="1200" height="280" fill="url(#sky)"/>
+    <rect width="1200" height="280" fill="url(#centerGlow)"/>
+    <circle cx="985" cy="112" r="145" fill="url(#moonGlow)"/>
+
+    <!-- Subtle Stars -->
+    <g fill="#e9d5ff" opacity="0.65">
+      <circle cx="85" cy="48" r="1.4"/><circle cx="170" cy="82" r="1"/><circle cx="245" cy="36" r="1.5"/>
+      <circle cx="330" cy="64" r="1.1"/><circle cx="420" cy="32" r="1.3"/><circle cx="515" cy="52" r="1"/>
+      <circle cx="695" cy="40" r="1.2"/><circle cx="780" cy="70" r="1.4"/><circle cx="845" cy="35" r="1.1"/>
+      <circle cx="1115" cy="48" r="1.5"/><circle cx="1155" cy="95" r="1.1"/><circle cx="130" cy="135" r="1"/>
+      <circle cx="290" cy="110" r="1.2"/><circle cx="810" cy="128" r="1"/><circle cx="1090" cy="145" r="1.3"/>
+    </g>
+
+    <!-- Full Moon -->
+    <circle cx="985" cy="112" r="76" fill="url(#moonBody)"/>
+    <circle cx="962" cy="96" r="14" fill="#a855f7" opacity="0.18"/>
+    <circle cx="1008" cy="124" r="20" fill="#7e22ce" opacity="0.2"/>
+    <circle cx="998" cy="78" r="9" fill="#9333ea" opacity="0.16"/>
+
+    <!-- Back Mountain Range -->
+    <path d="M0 280 L0 185 L110 128 L225 182 L345 148 L475 205 L630 168 L790 212 L945 162 L1085 190 L1200 155 L1200 280 Z" fill="url(#mountainBack)"/>
+
+    <!-- Mid Mountain Range -->
+    <path d="M0 280 L0 218 L155 165 L285 215 L440 192 L615 232 L780 196 L925 224 L1070 176 L1200 205 L1200 280 Z" fill="url(#mountainMid)"/>
+
+    <!-- Foreground Cliff on Right -->
+    <path d="M840 280 L915 236 L985 212 L1058 214 L1120 228 L1200 216 L1200 280 Z" fill="#070312"/>
+    <!-- Foreground Ridge on Left -->
+    <path d="M0 280 L0 232 L115 216 L245 248 L360 280 Z" fill="#070312"/>
+
+    <!-- Seated Silhouette on Cliff -->
+    <g fill="#070312">
+      <!-- Head -->
+      <circle cx="1015" cy="176" r="7.5"/>
+      <!-- Torso & Seated Legs -->
+      <path d="M1012 184 C1004 188 1002 204 1005 215 L1026 215 C1029 205 1026 192 1019 185 Z"/>
+      <path d="M1006 205 L990 211 L994 222 L1009 216 Z"/>
+      <path d="M1016 202 L1004 214 L1012 222 L1026 214 Z"/>
+    </g>
+
+    <!-- Main Typography -->
+    <text x="600" y="122" text-anchor="middle" fill="url(#titleGrad)" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="60" font-weight="800" letter-spacing="14">MALAIRAJ</text>
+
+    <text x="600" y="168" text-anchor="middle" fill="#e2e8f0" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="400" letter-spacing="0.4">Building products with code, data &amp; intelligent systems</text>
+
+    <!-- Sub-line with flanking rules -->
+    <line x1="305" y1="205" x2="405" y2="205" stroke="url(#lineLeft)" stroke-width="1.5"/>
+    <text x="600" y="210" text-anchor="middle" fill="#c084fc" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="500" letter-spacing="1.2">Python  •  SQL  •  React  •  Machine Learning</text>
+    <line x1="795" y1="205" x2="895" y2="205" stroke="url(#lineRight)" stroke-width="1.5"/>
+  </g>
+
+  <!-- Crisp Neon Border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="15.5" stroke="#3b1d6a" stroke-width="1.5"/>
+</svg>
