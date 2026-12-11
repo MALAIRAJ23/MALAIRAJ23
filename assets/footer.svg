@@ -1,0 +1,26 @@
+<svg width="1200" height="85" viewBox="0 0 1200 85" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b0764" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#7e22ce" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#c084fc" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#7e22ce" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#3b0764" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="waveFill" x1="600" y1="20" x2="600" y2="85" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7e22ce" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#090516" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-40%" width="120%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <path d="M0 55 Q 250 10, 520 48 T 1020 30 Q 1120 22, 1200 42 L 1200 85 L 0 85 Z" fill="url(#waveFill)"/>
+  <path d="M0 55 Q 250 10, 520 48 T 1020 30 Q 1120 22, 1200 42" stroke="url(#waveGrad1)" stroke-width="2.5" fill="none" filter="url(#glow)"/>
+  <path d="M0 68 Q 320 36, 640 52 T 1200 28" stroke="url(#waveGrad1)" stroke-width="1.2" opacity="0.6" fill="none"/>
+</svg>
